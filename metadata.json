@@ -1,0 +1,10 @@
+{
+  "name": "ANDC - Student NFT",
+  "description": "Verified blockchain-based Student Identity NFT created using Remix & IPFS.",
+  "image": "ipfs://bafkreib32qwx5nsm3wz7dsdrnn2msyztxplbpn3vfr43spz3dpgttxpdoy",
+  "attributes": [
+    { "trait_type": "University", "value": "Tech University Delhi" },
+    { "trait_type": "Course", "value": "B.Tech CSE" },
+    { "trait_type": "Year", "value": "2025" }
+  ]
+}
